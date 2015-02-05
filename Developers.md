@@ -1,22 +1,24 @@
 # Controls Development
 
-## Embed Binding
+#### Embed Binding
 It is possible to embed a control or controls in your own control. What this means is you can use the view and viewmodel defined by another control to manipulate whatever model your own control supplies. For example, suppose you want a slider to toggle a property in your control's spec. You could implement your own slider, or you could embed the readily available Slider control and have it bound to the aforementioned property. This is easily done by minOS's embed binding.
 
-Example:
+##### Example
 ```    
 <div data-bind="embed: {spec: ..., data: ..., ds: ...}"></div>
 ```
 
-Parameters:  
-**data** (string)  
-The object you want the embedded control to manipulate (i.e. the model).  
-**spec** (string)  
-The spec of the control to embed (i.e. the view and viewmodel).  
-**ds** (string) (optional)  
-The spec of the datasource that the control is using.  
+##### Parameters 
+* data  
+The object you want the embedded control to manipulate (i.e. the model).
 
-Notes:  
+* spec  
+The spec of the control to embed (i.e. the view and viewmodel) in JSON.
+
+* ds  
+(optional) The spec of the datasource that the control is using in JSON.
+
+##### Notes
 To retrieve the spec of the control you want to embed follow these steps or watch this video: 
 1. Go to any form/page designer that can use the control to embed. 
 2. Add the control to a box.
