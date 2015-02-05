@@ -19,7 +19,7 @@ The spec of the control to embed (i.e. the view and viewmodel) in JSON.
 (optional) The spec of the datasource that the control is using in JSON.
 
 ##### Notes
-To retrieve the spec of the control you want to embed follow these steps or watch this video: 
+To retrieve the spec of the control you want to embed follow these steps or watch this video:   
 1. Go to any form/page designer that can use the control to embed. 
 2. Add the control to a box.  
 3. Use the control's settings to configure the control to whatever you please. You can even have it use a datasource if supported.  
