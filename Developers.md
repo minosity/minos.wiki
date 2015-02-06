@@ -49,4 +49,4 @@ To retrieve the spec of the control you want to embed follow these steps or watc
 5. Copy and paste the strings to the parameters of the embed binding.  
 
 ##### Note 2
-The datasource will only work if the control is in a context with the right permissions.
+The datasource, if using one, will only work if the control is in a context with the right permissions.
