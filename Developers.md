@@ -9,6 +9,10 @@ This callback has no parameters. Before you can use any other functions, the dat
 ###### Return
 An object containing information about the datasource the control is currently consuming.
 
+### ds.fields()
+###### Return
+An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources.
+
 # minOS Knockout Bindings
 
 ## embed
