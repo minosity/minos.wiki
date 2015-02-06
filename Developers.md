@@ -11,7 +11,7 @@ An object containing information about the datasource the control is currently c
 
 ### ds.fields()
 ###### Return
-An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources.
+An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources. The root datasource is under 'This' while the joined datasources are under their respective datasource ids.
 
 ### ds.setMap(mapping [,callback])
 ###### mapping
