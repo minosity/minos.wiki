@@ -1,22 +1,28 @@
-# Controls Development
+# DataSource
+The ds namespace holds all the datasource API functions.
 
-#### Embed Binding
-It is possible to embed a control or controls in your own control. What this means is you can use the view and viewmodel defined by another control to manipulate whatever model your own control supplies. For example, suppose you want a slider to toggle a property in your control's spec. You could implement your own slider, or you could embed the readily available Slider control and have it bound to the aforementioned property. This is easily done by minOS's embed binding.
+### ds.ready([callback])
+###### callback
+This callback has no parameters. Before you can use any other functions, the datasource needs to ready itself. Once it is ready, the callback of the ready function will trigger. The callback is where you can use the other functions.
 
-##### Example
+### ds.info()
+###### Return
+An object containing information about the datasource the control is currently consuming.
+
+# minOS Knockout Bindings
+
+## embed
+It is possible to embed a control or controls in your own control. What this means is you can use the view and viewmodel defined by another control to manipulate whatever model your own control supplies. For example, suppose you want a slider to toggle a property in your control's spec. You could implement your own slider, or you could embed the readily available Slider control and have it bound to the aforementioned property. This is easily done by the embed binding.
+
 ```    
-<div data-bind="embed: {spec: ..., data: ..., ds: ...}"></div>
+<div data-bind="embed: [param]"></div>
 ```
 
-##### Parameters 
-* data  
-The object you want the embedded control to manipulate (i.e. the model).
-
-* spec  
-The spec of the control to embed (i.e. the view and viewmodel) in JSON.
-
-* ds  
-(optional) The spec of the datasource that the control is using in JSON.
+###### param  
+This is an object with three properties:
+* data: The object you want the embedded control to manipulate (i.e. the model).
+* spec: The spec of the control to embed (i.e. the view and viewmodel) in JSON.
+* ds: The spec of the datasource that the control is using in JSON. This is optional.
 
 ##### Notes
 To retrieve the spec of the control you want to embed follow these steps or watch this video:   
