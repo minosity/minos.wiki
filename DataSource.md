@@ -1,6 +1,6 @@
 # DataSource
 
-## Have your control consume a DataSource
+## Consuming a DataSource
 
 ```
 var opts = {
@@ -25,6 +25,9 @@ var opts = {
 }	
 _m.consumer(spec, data, opts)
 ```
+
+###### hideUI
+Hides the mapfield UI and the buttons to map to it. Often used in conjunction with programmatic mapping to have the control automatically do the mapping for the designer instead of having the designer do it him or herself. It is optional and defaults to false if not specified.
 
 ## DataSource APIs
 
