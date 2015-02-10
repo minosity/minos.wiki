@@ -1,4 +1,33 @@
 # DataSource
+
+## Have your control consume a DataSource
+
+```
+var opts = {
+    onData : {  
+        receive: function (dt, ctx, mapFld, inst) {
+            
+        }, 
+        change: function (dt, ctx, mapFld, inst) {
+
+        }
+    },
+    map: {
+        x: {
+            name: ...,
+            min: ...,
+            max: ...,
+            type: ...
+        },
+        ...
+    },
+    hideUI: true
+}	
+_m.consumer(spec, data, opts)
+```
+
+## DataSource APIs
+
 The ds namespace holds all the datasource API functions.
 
 ### ds.ready(callback)
