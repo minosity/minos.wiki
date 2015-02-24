@@ -25,13 +25,34 @@ var opts = {
 }	
 _m.consumer(spec, data, opts)
 ```
-###### onData
+##### onData
 onData should have two properties called receive and change. If your control is consuming a datasource, the receive function will trigger on load and the change function will trigger whenever the consumed datasource gets data.
 
-###### map
+###### data
+Data.
+
+###### ctx
+Context.
+
+###### mapfld
+Mapfield.
+
+###### inst
+Box instance.
+
+###### bIdx
+Index in repeatable box.
+
+###### cIdx
+Index in repeatable container.
+
+###### con
+Data container.
+
+##### map
 How your control's mapfield maps to the consumed datasource fields.
 
-###### hideUI
+##### hideUI
 Hides the mapfield UI and the buttons to map to it. Often used in conjunction with programmatic mapping to have the control automatically do the mapping for the designer instead of having the designer do it him or herself. It is optional and defaults to false if not specified.
 
 ## DataSource APIs
