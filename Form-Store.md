@@ -1,3 +1,4 @@
+<pre>
 Subscribe to container change:
 
 var fs = new FormStore()
@@ -10,3 +11,4 @@ fs.watchRow(containerId, {
   // arguments[0] -> 
 })
 
+</pre>
