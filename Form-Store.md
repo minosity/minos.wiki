@@ -22,6 +22,6 @@ fs.watchData(containerId, {
   'change': function () {},
   // arguments[0] -> latest value for observable array
   'data': function () {}
-  // arguments[0] -> { status: 'data', index: 0, value: , conIndex: 0 }
+  // arguments[0] -> { status: 'data', index: 0, conIndex: 0, value: }
 })
 </pre>
