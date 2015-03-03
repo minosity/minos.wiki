@@ -14,7 +14,7 @@ fs.watchRow(containerId, {
 <u>Subscribe to field change:</u>
 
 var fs = new FormStore()
-fs.watchData(containerId, {
+fs.watchData(boxId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
