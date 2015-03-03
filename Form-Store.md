@@ -11,7 +11,7 @@ fs.watchRow(containerId, {
   // arguments[0] -> latest value for observable array
 })
 
-<u>Subscribe to container change:</u>
+<u>Subscribe to field change:</u>
 
 var fs = new FormStore()
 fs.watchData(containerId, {
