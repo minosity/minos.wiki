@@ -81,3 +81,10 @@ Triggers after the mapfields have been set.
 ### ds.list()
 ###### Return
 Returns an array of info on all datasources that exist in the page/form.
+
+## Box Spec
+
+###spec._onDsChange(callback)
+
+###### callback
+Callback fires when there is a change in the ds. Callback parameter is the meta of the ds.
