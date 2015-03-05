@@ -87,4 +87,4 @@ Returns an array of info on all datasources that exist in the page/form.
 ###spec._onDsChange(callback)
 
 ###### callback
-Callback fires when there is a change in the ds. Callback parameter is the meta of the ds. If widget is a producer based on a DS it consumes, this spec property is mandatory. (Anas: Maybe should throw error message if missing this property.)
+Callback fires when there is a change in the DS. (Anas: Ideally should only fire when there is a change in the DS meta.)
