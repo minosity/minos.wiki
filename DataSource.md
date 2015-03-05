@@ -55,32 +55,7 @@ How your control's mapfield maps to the consumed datasource fields.
 ##### hideUI
 Hides the mapfield UI and the buttons to map to it. Often used in conjunction with programmatic mapping to have the control automatically do the mapping for the designer instead of having the designer do it him or herself. It is optional and defaults to false if not specified.
 
-## DataSource APIs
 
-The ds namespace holds all the datasource API functions.
-
-### ds.ready(callback)
-###### callback
-This callback has no parameters. Before you can use any other functions, the datasource needs to ready itself. Once it is ready, the callback of the ready function will trigger. The callback is where you can use the other functions.
-
-### ds.info()
-###### Return
-An object containing information about the datasource the control is currently consuming.
-
-### ds.fields()
-###### Return
-An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources. The root datasource is under 'This' while the joined datasources are under their respective datasource ids.
-
-### ds.setMap(mapping [,callback])
-###### mapping
-Set the mapfield of the control according to the mapping. The keys correspond to the mapfield ids and the property value is an array of the fields you want mapped. For example, if your control have x and y as mapfields, then you can map fields of the currently consumed datasource by retrieving the fields with ds.fields() and then putting the field objects into the mapping object so that mapping = {x: [f1, f2], y: [f3]}.
-
-###### callback
-Triggers after the mapfields have been set.
-
-### ds.list()
-###### Return
-Returns an array of info on all datasources that exist in the page/form.
 
 ## Producing a DataSource
 
@@ -111,3 +86,30 @@ pData is an array of records that this producer will produce. Any box that consu
 
 ###### callback
 Callback fires when there is a change in the DS meta. (Issue: Seems to fire when saveMeta is triggered, which can happen when clicking Save on pop-up settings or unfocusing side-panel settings, even though the meta has no change.)
+
+## DataSource APIs
+
+The ds namespace holds all the datasource API functions.
+
+### ds.ready(callback)
+###### callback
+This callback has no parameters. Before you can use any other functions, the datasource needs to ready itself. Once it is ready, the callback of the ready function will trigger. The callback is where you can use the other functions.
+
+### ds.info()
+###### Return
+An object containing information about the datasource the control is currently consuming.
+
+### ds.fields()
+###### Return
+An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources. The root datasource is under 'This' while the joined datasources are under their respective datasource ids.
+
+### ds.setMap(mapping [,callback])
+###### mapping
+Set the mapfield of the control according to the mapping. The keys correspond to the mapfield ids and the property value is an array of the fields you want mapped. For example, if your control have x and y as mapfields, then you can map fields of the currently consumed datasource by retrieving the fields with ds.fields() and then putting the field objects into the mapping object so that mapping = {x: [f1, f2], y: [f3]}.
+
+###### callback
+Triggers after the mapfields have been set.
+
+### ds.list()
+###### Return
+Returns an array of info on all datasources that exist in the page/form.
