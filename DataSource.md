@@ -82,6 +82,29 @@ Triggers after the mapfields have been set.
 ###### Return
 Returns an array of info on all datasources that exist in the page/form.
 
+## Producing a DataSource
+
+### Initialization
+
+```
+_m.publisher(spec, data, {meta: ..., follow: ... })
+```
+##### meta
+The meta of the DataSource.
+
+##### follow
+Optional. Set to true if your control will be both a consumer and a producer, and its producer's meta is dependent on its consumer's meta. The setting tells it to wait for the DS it consumes to be ready before initializing.
+
+### Functions
+
+### spec._publisher.meta(pMeta)
+##### pMeta
+This function programatically sets the meta of this producer to pMeta. If the meta is dependent on the consumer, set the follow option to true.
+
+### spec._publisher.notify(pData)
+##### pData
+pData is an array of records that this producer will produce. Any box that consumes this producer will receive this data at the time this function is invoked.
+
 ## Box Spec
 
 ###spec._onDsChange(callback)
