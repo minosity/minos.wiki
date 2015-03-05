@@ -87,4 +87,4 @@ Returns an array of info on all datasources that exist in the page/form.
 ###spec._onDsChange(callback)
 
 ###### callback
-Callback fires when there is a change in the DS. (Anas: Ideally should only fire when there is a change in the DS meta.)
+Callback fires when there is a change in the DS meta. (Issue: Seems to fire when saveMeta is triggered, which can happen when clicking Save on pop-up settings or unfocusing side-panel settings, even though the meta has no change.)
