@@ -1,7 +1,13 @@
 <pre>
-<u>Subscribe to container change:</u>
-
 // fs = FormStore
+
+<u>Access container</u>
+var containers = fs.containers(containerId) // return observable array
+
+<u>Access field</u>
+var fields = fs.containers(containerId)[containerIndex].fields(fieldId) // return observable array
+
+<u>Subscribe to container change:</u>
 var subscriber= fs.subscribeContainer(containerId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
@@ -12,8 +18,6 @@ var subscriber= fs.subscribeContainer(containerId, {
 })
 
 <u>Subscribe to field change:</u>
-
-// fs = FormStore
 var subscriber= fs.subscribeField(boxId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
