@@ -2,7 +2,7 @@
 <u>Subscribe to container change:</u>
 
 // fs = FormStore
-var subscriber= fs.watchRow(containerId, {
+var subscriber= fs.subscribeContainer(containerId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
@@ -14,7 +14,7 @@ var subscriber= fs.watchRow(containerId, {
 <u>Subscribe to field change:</u>
 
 // fs = FormStore
-var subscriber= fs.watchData(boxId, {
+var subscriber= fs.subscribeField(boxId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
