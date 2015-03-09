@@ -80,14 +80,14 @@ Example meta returned from datasource. Note the comments.
         "dt": "UX5ttUQwriHcRWJO",
         "t": "UX5ttUQwriHcRWJO"
         "ct": "UNjxfUQwrh-0zJ_J",
-        "c": "c5", // belongs to a repeatable container
+        "c": "c5", // belongs to repeatable container c5
     }, { // this field is a repeatable field that belongs to a repeatable container
         "id": "f20",
         "n": "Details", 
         "dt": "UX5ttUQwriHcRWJO",
         "t": "UX5ttUQwriHcRWJO",
         "ct": "UNjxfUQwrh-0zJ_J",
-        "c": "c5", // belongs to a repeatable container
+        "c": "c5", // belongs to repeatable container c5
         "multi": true // is a repeatable field
     }, {
         "id": "f3",
