@@ -1,6 +1,6 @@
-# Meta
+# ctx.meta
 
-Example meta. Note the comments.
+Example meta returned from datasource. Note the comments.
 
 ```
 {
