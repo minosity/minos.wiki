@@ -2,7 +2,7 @@
 <u>Subscribe to container change:</u>
 
 // fs = FormStore
-var watcher = fs.watchRow(containerId, {
+var subscriber= fs.watchRow(containerId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
@@ -14,7 +14,7 @@ var watcher = fs.watchRow(containerId, {
 <u>Subscribe to field change:</u>
 
 // fs = FormStore
-var watcher = fs.watchData(boxId, {
+var subscriber= fs.watchData(boxId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
@@ -25,6 +25,6 @@ var watcher = fs.watchData(boxId, {
   // arguments[0] -> { status: 'data', index: 0, conIndex: 0, value: }
 })
 
-<u>Dispose watcher</u>
-watcher.dispose()
+<u>Dispose subscriber</u>
+subscriber.dispose()
 </pre>
