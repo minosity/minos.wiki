@@ -1,4 +1,5 @@
 # Container
+<pre>
 var containers = fs.containers(containerId) // return observable array
 
 containers.addRow = function (index) // push will be apply if index is not a numeric, return new row
@@ -11,18 +12,20 @@ container.index = function () // return index of current container in containers
 container.multi = {
   fieldId1: false, fieldId2: true
 }
-
-<u>Access field</u>
-
+</pre>
+# Field
+<pre>
 var fields = container.fields(fieldId) // return observable array
 
 fields.addData = function (newData) // return Data after field's Init
 fields.removeData = // not yet finalize
 fields.index = function () // return index of field's container in containers
 fields.getBoxInstance = function (boxIndex) // if pass in boxIndex, return box instance, else return array of box instance
+</pre>
 
-
-<u>Subscribe to containers change:</u>
+# Subscribe the change:</u>
+<pre>
+<u>Containers:</u>
 var subscriber= fs.subscribeContainer(containerId, {
   'added': function () {},
   // arguments[0] -> { status: 'added', index: 0, value: }
@@ -32,7 +35,7 @@ var subscriber= fs.subscribeContainer(containerId, {
   // arguments[0] -> latest value for observable array
 })
 
-<u>Subscribe to fields change:</u>
+<u>Fields:</u>
 var subscriber= fs.subscribeField(boxId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
