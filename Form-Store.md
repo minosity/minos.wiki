@@ -15,6 +15,8 @@ container.multi = {
   fieldId1: false, fieldId2: true
 }
 
+<u>Access field</u>
+
 var fields = container.fields(fieldId) // return observable array
 
 fields.addData = function (newData) // return Data after field's Init
