@@ -4,6 +4,11 @@
 <u>Access container</u>
 var containers = fs.containers(containerId) // return observable array
 
+<u>Functions</u>
+fields
+getIndex
+
+
 <u>Subscribe to container change:</u>
 var subscriber= fs.subscribeContainer(containerId, {
   'added': function (obj) {},
