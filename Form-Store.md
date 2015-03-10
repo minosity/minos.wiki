@@ -4,7 +4,7 @@
 <u>Access container</u>
 var containers = fs.containers(containerId) // return observable array
 
-containers.addRow = function (index) // return new row
+containers.addRow = function (index) // push will be apply if index is not a numeric, return new row
 containers.removeRow = function (param) // param can be index number or data, return removed row in array
 
 var container = containers()[0]
