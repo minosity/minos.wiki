@@ -1,7 +1,4 @@
-<pre>
-// fs = FormStore
-
-<u>Access container</u>
+# Container
 var containers = fs.containers(containerId) // return observable array
 
 containers.addRow = function (index) // push will be apply if index is not a numeric, return new row
