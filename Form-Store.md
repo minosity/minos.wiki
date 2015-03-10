@@ -6,7 +6,7 @@ var containers = fs.containers(containerId) // return observable array
 
 <u>Functions</u>
 fields
-getIndex
+index
 
 
 <u>Subscribe to container change:</u>
