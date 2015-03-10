@@ -1,11 +1,9 @@
 <pre>
 // fs = FormStore
-
+<ul>
+<li>
 <u>Access container</u>
 var containers = fs.containers(containerId) // return observable array
-
-<u>Access field</u>
-var fields = fs.containers(containerId)[containerIndex].fields(fieldId) // return observable array
 
 <u>Subscribe to container change:</u>
 var subscriber= fs.subscribeContainer(containerId, {
@@ -16,6 +14,10 @@ var subscriber= fs.subscribeContainer(containerId, {
   'change': function () {}
   // arguments[0] -> latest value for observable array
 })
+</li>
+</li>
+<u>Access field</u>
+var fields = fs.containers(containerId)[containerIndex].fields(fieldId) // return observable array
 
 <u>Subscribe to field change:</u>
 var subscriber= fs.subscribeField(boxId, {
@@ -28,7 +30,10 @@ var subscriber= fs.subscribeField(boxId, {
   'data': function () {}
   // arguments[0] -> { status: 'data', index: 0, conIndex: 0, value: }
 })
-
+</li>
+<li>
 <u>Dispose subscriber</u>
 subscriber.dispose()
+</li>
+</ul>
 </pre>
