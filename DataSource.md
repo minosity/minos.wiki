@@ -62,9 +62,10 @@ Example meta returned from datasource. Note the comments.
     "t": "UX5uf0QwriHcRWJR",
     "ct": "UPOQfEQwrhzcdQ3Q"
 },
-"f16": {
-    "id": "f16",
-    "n": "Department",
+"f16": { 
+    "a": "VO_xfdWR3w2gTpaN" // field is doclinked to this appId
+    "id": "f16.f2",
+    "n": "Dept > Name",
     "dt": "UnxIGaxLCw6EI89D",
     "t": "UnxIGaxLCw6EI89D",
     "ct": "VPPOQ9WR3wyYhboI"
