@@ -26,7 +26,7 @@ fields.getBoxInstance = function (boxIndex) // if pass in boxIndex, return box i
 # Subscribe the change:</u>
 <pre>
 <u>Containers:</u>
-var subscriber= fs.subscribeContainer(containerId, {
+var subscriber = fs.subscribeContainer(containerId, {
   'added': function () {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
@@ -36,7 +36,7 @@ var subscriber= fs.subscribeContainer(containerId, {
 })
 
 <u>Fields:</u>
-var subscriber= fs.subscribeField(boxId, {
+var subscriber = fs.subscribeField(boxId, {
   'added': function (obj) {},
   // arguments[0] -> { status: 'added', index: 0, value: }
   'deleted': function () {},
