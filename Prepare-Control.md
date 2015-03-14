@@ -32,9 +32,9 @@ Field/Widget
     //** Runtime Script **//
 
     exports.init = function (spec, data, ds) {
-      data = data || {};
-      
-      spec.noJSON = ['NoMulti', 'NoReq', 'NoUniq', ...]
+      {init}
+
+      spec.noJSON = [...]
     }
 /**** if field ****/
     exports.initData = function (spec, data) {}
