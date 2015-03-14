@@ -12,7 +12,8 @@ Field/Widget
     kind: , // w or f
     icon: ,
     cond: { // condition
-      tmpl: {}
+      tmpl: {},
+      fn: {}
     },
 /**** if design mode ****/
     help: ,
