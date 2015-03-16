@@ -205,7 +205,7 @@ pData is an array of records that this producer will produce. Any box that consu
 ###spec._onDsChange(callback)
 
 ###### callback
-Callback fires when there is a change in the DS meta. (Issue: Seems to fire when saveMeta is triggered, which can happen when clicking Save on pop-up settings or unfocusing side-panel settings, even though the meta has no change.)
+Callback fires when there is a change in the DS meta at the moment when clicking the Save on pop-up settings or when unfocusing side-panel settings.
 
 ## DataSource APIs
 
