@@ -8,7 +8,7 @@ Returns a slot, which holds containers or controls.
 
 ## _slot binding
 
-Bind a slot to render the contents of the slot. If the slot is empty, then a 'Add Control/Container' button will appear for designers to add contents to the slot.
+Bind a slot to render the contents of the slot. If the slot is empty, then an 'Add Control/Container' button will appear for designers to add contents to the slot.
 
 ## Example: Columns in Core-Containers
 
