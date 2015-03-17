@@ -15,7 +15,7 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 #### Container spec
 ```
 {
-	"_id": "4fatsgWSk",
+	"_id": "c2",
 	"_multi": "false",
 	"columns": ["c3", "f3", "f4", "c5"]
 }
