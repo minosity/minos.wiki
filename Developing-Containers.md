@@ -82,7 +82,7 @@ Container.prototype = {
 ```
 <div data-bind="checked: _multi"><i class="icon-multi"></i><div>
 <div data-bind="foreach: columns">
-   <div data-bind="_slot: $data"></div>
+   <div data-bind="slot: $data"></div>
    <div data-bind="click: $parent.deleteColumn.bind($parent, {idx: $index})"><i class="icon-delete"></i></div>
    <div data-bind="click: $parent.addEmptyColumn.bind($parent, {idx: $index})"><i class="icon-plus"></i></div>
 </div>
