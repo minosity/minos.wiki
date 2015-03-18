@@ -221,7 +221,22 @@ An object containing information about the datasource the control is currently c
 
 ### ds.fields()
 ###### Return
-An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources. The root datasource is under 'This' while the joined datasources are under their respective datasource ids.
+An object containing all the fields of the datasource the control is currently consuming. The fields also includes those joined from other datasources. The root datasource is under 'This' while the joined datasources are under their respective datasource ids. Below is an example of the information returned per field.
+
+```
+{
+   _appId: "VOwrn9WR3xP0zdxk",
+   _ct: "UNjxfUQwrh-0zJ_J",
+   _dt: "UX5ttUQwriHcRWJO",
+   _fldId: "f19",
+   _joinId: null,
+   c: "c5",
+   id: "f19",
+   multi: undefined,
+   n: "Duty",
+   xid: "f19"
+}
+```
 
 ### ds.setMap(mapping [,callback])
 ###### mapping
