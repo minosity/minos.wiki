@@ -6,7 +6,7 @@ The id of fields (controls or containers) to load into the slot. If not provided
 #### Return
 Returns a slot, which holds containers or controls.
 
-## _slot binding
+## slot binding
 
 Bind a slot to render the contents of the slot. If the slot is empty, then an 'Add Control/Container' button will appear for designers to add contents to the slot.
 
