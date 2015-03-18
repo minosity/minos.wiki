@@ -17,7 +17,7 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 {
 	"_id": "c2",
 	"_multi": "false",
-	"columns": ["c3", "f3", "f4", "c5"]
+	"columns": [{"id": "c3"}, {"id": "f2"}, {"id": "f3"}, {"id": "c4"}]
 }
 ```
 
@@ -50,14 +50,14 @@ Container.prototype = {
          root = param.root;
 
       // required by system
-      self._id(spec._id)
-      self._multi(spec._multi)
+      self._id(spec._id || counter.next('c'))
+      self._multi(spec._multi || false)
 
       // container structure 
       if (spec.columns.length > 0) {
          spec.columns.forEach(function(cV) {
             self.columns.push(new _m.Slot({
-               id: cV
+               id: cV.id
             }))
          })
       } else
