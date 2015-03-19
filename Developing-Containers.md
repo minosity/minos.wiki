@@ -1,4 +1,4 @@
-## new con.Slot( id )
+## new con.Slot( { id: ...} )
 
 #### id
 The id of fields, widgets or containers to load into the slot. If not provided, the slot is considered empty.
