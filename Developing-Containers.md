@@ -6,6 +6,13 @@ The id of fields (controls or containers) to load into the slot. If not provided
 #### Return
 Returns a slot, which holds containers or controls.
 
+## dispose(slot)
+
+#### slot
+Properly disposes the slot given. 
+
+#### 
+
 ## slot binding
 
 Bind a slot to render the contents of the slot. If the slot is empty, then an 'Add Control/Container' button will appear for designers to add contents to the slot.
@@ -23,13 +30,15 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 
 #### spec
 ```
+var api = require('container-api')
+
 spec.columns = ko.o([])
 
 spec.addEmptyColumn = function(param) {
   var self = this,
      idx = param.idx;
 
-  spec.columns.splice(idx, 0, new _m.Slot())
+  spec.columns.splice(idx, 0, new api.Slot())
 }
 
 spec.deleteColumn = function(param) {
@@ -37,16 +46,16 @@ spec.deleteColumn = function(param) {
      idx = param.idx;
 
   var removed = self.columns.splice(idx, 1)[0];
-  removed.dispose() // properly dispose of removed slot
+  api.dispose(removed) // properly dispose of removed slot
 }
 
 // container structure 
 if (data.columns.length > 0) {
    spec.columns.forEach(function(cV) {
-      self.columns.push(new Slot({id: cV.id}))
+      self.columns.push(new api.Slot({id: cV.id}))
    }
 } else
-   self.columns.push(new Slot())
+   self.columns.push(new api.Slot())
 ```
 
 #### template
