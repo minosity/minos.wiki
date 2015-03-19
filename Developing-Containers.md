@@ -4,7 +4,7 @@
 The id of controls or containers to load into the slot. If not provided, the slot is considered empty.
 
 #### Return
-Returns a Slot object, something can hold containers or controls.
+Returns a Slot object which is something that can hold containers or controls.
 
 ## dispose(slot)
 
