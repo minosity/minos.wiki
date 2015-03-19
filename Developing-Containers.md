@@ -1,4 +1,4 @@
-## slot({id: ...})
+## new con.Slot({id: ...})
 
 #### id
 The id of controls or containers to load into the slot. If not provided, the slot is considered empty.
@@ -6,12 +6,10 @@ The id of controls or containers to load into the slot. If not provided, the slo
 #### Return
 Returns a Slot object which is something that can hold containers or controls.
 
-## dispose(slot)
+## con.dispose(slot)
 
 #### slot
-Properly disposes the slot given. 
-
-#### 
+A Slot object to properly dispose of.
 
 ## slot binding
 
@@ -22,15 +20,13 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 #### data
 ```
 {
-	"_id": "c2",
-	"_multi": "false",
 	"columns": [{"id": "c3"}, {"id": "f2"}, {"id": "f3"}, {"id": "c4"}]
 }
 ```
 
 #### spec
 ```
-var api = require('container-api')
+var con = require('container-api')
 
 spec.columns = ko.o([])
 
@@ -38,7 +34,7 @@ spec.addEmptyColumn = function(param) {
   var self = this,
      idx = param.idx;
 
-  spec.columns.splice(idx, 0, new api.Slot())
+  spec.columns.splice(idx, 0, new con.Slot())
 }
 
 spec.deleteColumn = function(param) {
@@ -46,21 +42,20 @@ spec.deleteColumn = function(param) {
      idx = param.idx;
 
   var removed = self.columns.splice(idx, 1)[0];
-  api.dispose(removed) // properly dispose of removed slot
+  con.dispose(removed) // properly dispose of removed slot
 }
 
 // container structure 
 if (data.columns.length > 0) {
    spec.columns.forEach(function(cV) {
-      self.columns.push(new api.Slot({id: cV.id}))
+      self.columns.push(new con.Slot({id: cV.id}))
    }
 } else
-   self.columns.push(new api.Slot())
+   self.columns.push(new con.Slot())
 ```
 
 #### template
 ```
-<div data-bind="checked: _multi"><i class="icon-multi"></i><div>
 <div data-bind="foreach: columns">
    <div data-bind="slot: $data"></div>
    <div data-bind="click: $parent.deleteColumn.bind($parent, {idx: $index})"><i class="icon-delete"></i></div>
