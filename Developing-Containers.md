@@ -23,59 +23,30 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 
 #### Container class
 ```
-function Container(param) {
-   var self = this,
-      spec = param.spec,
-      root = param.root;
+spec.columns = ko.o([])
 
-   // required by system
-   self._id = ko.o('')
-   self._multi = ko.o(false)
+spec.addEmptyColumn = function(param) {
+  var self = this,
+     idx = param.idx;
 
-   // container structure
-   self.columns = ko.o([])
-
-   // container functions
-   self.addEmptyColumn = self.addEmptyColumn.bind(self)
-   self.deleteColumn = self.deleteColumn.bind(self)
-
-   // initialize
-   self.init(param)
-
+  spec.columns.splice(idx, 0, new _m.Slot())
 }
-Container.prototype = {
-   init: function(param) {
-      var self = this,
-         spec = param.spec,
-         root = param.root;
 
-      // required by system
-      self._id(spec._id || counter.next('c'))
-      self._multi(spec._multi || false)
+spec.deleteColumn = function(param) {
+  var self = this,
+     idx = param.idx;
 
-      // container structure 
-      if (spec.columns.length > 0) {
-         spec.columns.forEach(function(cV) {
-            self.columns.push(new _m.Slot({
-               id: cV.id
-            }))
-         })
-      } else
-         self.columns.push(new _m.Slot())
-   },
-   addEmptyColumn: function(param) {
-      var self = this,
-         idx = param.idx;
+  var removed = self.columns.splice(idx, 1)[0];
+  removed.dispose() // properly dispose of removed slot
+}
 
-      self.columns.splice(idx, 0, new _m.Slot())
-   },
-   deleteColumn: function(param) {
-      var self = this,
-         idx = param.idx;
-
-      self.columns.splice(idx, 1)
+// container structure 
+if (data.columns.length > 0) {
+   spec.columns.forEach(function(cV) {
+      self.columns.push(new Slot({id: cV.id}))
    }
-}
+} else
+   self.columns.push(new Slot())
 ```
 
 #### Container template
