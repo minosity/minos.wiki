@@ -12,7 +12,7 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 
 ## Example: Columns in Core-Containers
 
-#### Container spec
+#### data
 ```
 {
 	"_id": "c2",
@@ -21,7 +21,7 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 }
 ```
 
-#### Container class
+#### spec
 ```
 spec.columns = ko.o([])
 
@@ -49,7 +49,7 @@ if (data.columns.length > 0) {
    self.columns.push(new Slot())
 ```
 
-#### Container template
+#### template
 ```
 <div data-bind="checked: _multi"><i class="icon-multi"></i><div>
 <div data-bind="foreach: columns">
