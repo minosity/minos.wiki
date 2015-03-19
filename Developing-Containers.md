@@ -1,10 +1,10 @@
 ## new con.Slot({id: ...})
 
 #### id
-The id of controls or containers to load into the slot. If not provided, the slot is considered empty.
+The id of fields, widgets or containers to load into the slot. If not provided, the slot is considered empty.
 
 #### Return
-Returns a Slot object which is something that can hold containers or controls.
+Returns a Slot object.
 
 ## con.dispose(slot)
 
@@ -13,7 +13,7 @@ A Slot object to properly dispose of.
 
 ## slot binding
 
-Bind a slot to render the contents of the slot. If the slot is empty, then an 'Add Control/Container' button will appear for designers to add contents to the slot.
+Bind a slot to render the contents of the slot. If the slot is empty, then an 'Add Field/Widget/Container' button will appear for designers to add contents to the slot.
 
 ## Example: Columns in Core-Containers
 
@@ -42,7 +42,7 @@ spec.deleteColumn = function(param) {
      idx = param.idx;
 
   var removed = self.columns.splice(idx, 1)[0];
-  con.dispose(removed) // properly dispose of removed slot
+  con.dispose(removed)
 }
 
 // container structure 
