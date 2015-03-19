@@ -1,4 +1,4 @@
-## new con.Slot( { id: ...} )
+## new con.Slot(id)
 
 #### id
 The id of fields, widgets or containers to load into the slot. If not provided, the slot is considered empty.
@@ -20,7 +20,7 @@ Bind a slot to render the contents of the slot. If the slot is empty, then an 'A
 #### data
 ```
 {
-	"columns": [{"id": "c3"}, {"id": "f2"}, {"id": "f3"}, {"id": "c4"}]
+	"columns": ["c3", "f2", "f3", "c4"]
 }
 ```
 
@@ -48,7 +48,7 @@ spec.deleteColumn = function(param) {
 // container structure 
 if (data.columns.length > 0) {
    spec.columns.forEach(function(cV) {
-      self.columns.push(new con.Slot({id: cV.id}))
+      self.columns.push(new con.Slot(cV))
    }
 } else
    self.columns.push(new con.Slot())
