@@ -1,26 +1,21 @@
-## new con.Slot(id)
+## con.slot(id)
 
 #### id
-The id of fields, widgets or containers to load into the slot. If not provided, the slot is considered empty.
+The id of the container, widget or field to return. If no id is given, returns null.
 
 #### Return
-Returns a Slot object.
-
-## con.dispose( slot )
-
-#### slot
-A Slot object to properly dispose of.
+A container, widget, field or null.
 
 ## slot binding
 
-Bind a slot to render the contents of the slot. If the slot is empty, then an 'Add Field/Widget/Container' button will appear for designers to add contents to the slot.
+Bind a container, widget or field to render it. If binding to null, then an 'Add Field/Widget/Container' button will appear.
 
 ## Example: Columns in Core-Containers
 
 #### data
 ```
 {
-	"columns": ["c3", "f2", "f3", "c4"]
+  "columns": ["c3", "f2", "f3", "c4"]
 }
 ```
 
@@ -30,35 +25,29 @@ var con = require('container-api')
 
 spec.columns = ko.o([])
 
-spec.addEmptyColumn = function(param) {
-  var self = this,
-     idx = param.idx;
-
-  spec.columns.splice(idx, 0, new con.Slot())
+spec.addEmptyColumn = function(idx) {
+  spec.columns.splice(idx, 0, con.slot())
 }
 
-spec.deleteColumn = function(param) {
-  var self = this,
-     idx = param.idx;
-
-  var removed = self.columns.splice(idx, 1)[0];
-  con.dispose(removed)
+spec.deleteColumn = function(idx) {
+  this.columns.splice(idx, 1)[0];
 }
 
 // container structure 
 if (data.columns.length > 0) {
    spec.columns.forEach(function(cV) {
-      self.columns.push(new con.Slot(cV))
-   }
+      self.columns.push(con.slot(cV))
+   })
 } else
-   self.columns.push(new con.Slot())
+   self.columns.push(con.slot())
+
 ```
 
 #### template
 ```
 <div data-bind="foreach: columns">
    <div data-bind="slot: $data"></div>
-   <div data-bind="click: $parent.deleteColumn.bind($parent, {idx: $index})"><i class="icon-delete"></i></div>
-   <div data-bind="click: $parent.addEmptyColumn.bind($parent, {idx: $index})"><i class="icon-plus"></i></div>
+   <div data-bind="click: $parent.deleteColumn.bind($parent, $index)"><i class="icon-delete"></i></div>
+   <div data-bind="click: $parent.addEmptyColumn.bind($parent, $index)"><i class="icon-plus"></i></div>
 </div>
 ```
