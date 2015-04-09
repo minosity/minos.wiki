@@ -35,7 +35,7 @@ spec.deleteColumn = function(idx) {
 
 // container structure 
 if (data.columns.length > 0) {
-   spec.columns.forEach(function(cV) {
+   spec.columns.forEach(function(cV){
       self.columns.push(con.slot(cV))
    })
 } else
