@@ -253,3 +253,10 @@ Triggers after the mapfields have been set.
 ### list()
 ###### Return
 Returns an array of info on all datasources that exist in the page/form.
+
+### consumeData(viewState [,callback])
+###### viewState
+The viewstate of the query for the data.
+
+###### callback
+Callback argument is the date returned from the query.
