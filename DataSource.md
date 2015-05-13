@@ -259,4 +259,4 @@ Returns an array of info on all datasources that exist in the page/form.
 The viewstate of the query for the data.
 
 ###### callback
-Callback argument is the date returned from the query.
+Callback argument returns an observable of the data. The developer is often expected to subscribe to this observable.
