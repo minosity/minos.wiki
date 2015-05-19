@@ -1,6 +1,7 @@
 # Container
 <pre>
-var containers = fs.containers(containerId) // return observable array
+var containers = fs.containers(containerId, loading) // return observable array, auto create if not exists
+// loading: default value is false/undefined. If is not loading, auto create will auto add first row data. This is design for new form to have all field pre create. 
 
 containers.addRow = function (index) // push will be apply if index is not a numeric, return new row
 containers.removeRow = function (param) // param can be index number or data, return removed row in array
@@ -15,7 +16,8 @@ container.multi = {
 </pre>
 # Field
 <pre>
-var fields = container.fields(fieldId) // return observable array
+var fields = container.fields(fieldId, loading) // return observable array, auto create if not exists
+// loading: default value is false/undefined. If is not loading, auto create will auto add first row data. This is design for new form to have all field pre create. 
 
 fields.addData = function (newData) // return Data after field's Init
 fields.removeData = // not yet finalize
