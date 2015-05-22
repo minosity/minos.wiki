@@ -247,6 +247,10 @@ An object containing all the fields of the datasource the control is currently c
 ###### mapping
 Set the mapfield of the control according to the mapping. The keys correspond to the mapfield ids and the property value is an array of the fields you want mapped. For example, if your control have x and y as mapfields, then you can map fields of the currently consumed datasource by retrieving the fields with ds.fields() and then putting the field objects into the mapping object so that mapping = {x: [f1, f2], y: [f3]}.
 
+### getMap(callback)
+###### callback
+The first argument will be an error message if it failed to get the mapping. The second argument is the mapping your control is currently using.
+
 ###### callback
 Triggers after the mapfields have been set.
 
