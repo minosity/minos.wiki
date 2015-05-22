@@ -205,7 +205,7 @@ pData is an array of records that this producer will produce. Any box that consu
 ###spec._onDsChange(callback)
 
 ###### callback
-Callback fires when clicking Save on pop-up settings or when unfocusing side-panel settings.
+Callback fires when clicking Save on pop-up settings or when unfocusing side-panel settings, or when another control that consumes the same DS does the same thing. The argument of the callback is the meta of the consumed DS. (Proposal: Anas thinks the first clause should be under spec.onSaveSettings since the rest is really for the Grid's DS producer functionality.)
 
 ## DataSource APIs
 
