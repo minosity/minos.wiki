@@ -251,9 +251,6 @@ Set the mapfield of the control according to the mapping. The keys correspond to
 ###### callback
 The first argument will be an error message if it failed to get the mapping. The second argument is the mapping your control is currently using.
 
-###### callback
-Triggers after the mapfields have been set.
-
 ### list()
 ###### Return
 Returns an array of info on all datasources that exist in the page/form.
