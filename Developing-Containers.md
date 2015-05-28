@@ -19,7 +19,7 @@ Bind a container, widget or field to render it. If binding to null, then an 'Add
 }
 ```
 
-#### spec
+#### init data
 ```
 var con = require('container-api')
 
